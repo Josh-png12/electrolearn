@@ -98,7 +98,6 @@ export default async function SubjectPage({ params }: Props) {
                     borderColor: "var(--border)",
                     animationDelay: `${i * 90}ms`,
                   }}
-                  onMouseEnter={() => {}}
                 >
                   {/* Gradient top strip by difficulty */}
                   <div
